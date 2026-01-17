@@ -1,12 +1,8 @@
-# SpeakWise – AI-Powered Speech Coaching Platform 🎤
+# Eloquence
 
-SpeakWise is a full‑stack AI speech coaching platform that helps users practice speaking, get objective feedback, and track their improvement over time.  
+Eloquence is a full‑stack AI speech coaching platform that helps users practice speaking, get objective feedback, and track their improvement over time.  
 It combines browser‑based audio recording, speech analysis, AI‑generated feedback, and a gamified Practice Hub with streaks and achievements.
 
-> Live Frontend: https://speak-wise-speech-ai-coach.vercel.app/  
-> Backend API: https://speakwise-backend-yuh6.onrender.com/
-
----
 
 ## 🌟 Key Features
 
@@ -20,15 +16,6 @@ It combines browser‑based audio recording, speech analysis, AI‑generated fee
   - Overall score
 - View a detailed analysis with transcript, scores, and AI‑generated feedback.
 
-### 2. Practice Hub
-- Curated exercises:
-  - Tongue twisters
-  - News article reading
-  - Pacing and pause control
-  - Storytelling, confidence drills, etc.
-- Daily challenges & AI‑recommended activities based on your weak areas.
-- In‑modal assessment:
-  - Record → Analyze → See results → Click **Complete** to update progress.
 
 ### 3. Progress & Gamification
 - **UserProgress** tracked in MongoDB:
@@ -51,7 +38,7 @@ It combines browser‑based audio recording, speech analysis, AI‑generated fee
 
 ---
 
-## 🏗️ Tech Stack
+## Tech Stack
 
 **Frontend**
 - React (Vite)
@@ -69,18 +56,13 @@ It combines browser‑based audio recording, speech analysis, AI‑generated fee
 - Google Generative Language (Gemini) API for feedback & practice suggestions
 - Speech‑to‑Text integration using Google Cloud credentials
 
-**DevOps / Hosting**
-- Vercel (frontend) – `client/` as Root Directory
-- Render (backend) – Express Web Service
-- MongoDB Atlas – database
-- Environment variables for all secrets/URLs
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```bash
-SpeakWise/
+Eloquence/
   server/
     index.js                # Express app entry
     package.json
@@ -141,7 +123,7 @@ SpeakWise/
 
 ---
 
-## 🧩 Architecture Overview
+## Architecture Overview
 
 **High-Level Flow**
 
@@ -162,78 +144,11 @@ SpeakWise/
 
 ---
 
-## 🚀 Getting Started Locally
 
-### Prerequisites
-- Node.js (>= 18)
-- npm or yarn
-- MongoDB URI (Atlas or local)
-- Gemini API key
-- Google Cloud credentials (for speech‑to‑text)
-
-### 1. Clone
-
-```bash
-git clone https://github.com/akshatkumar2006/SpeakWise.git
-cd SpeakWise
-```
-
-### 2. Backend Setup
-
-```bash
-cd server
-cp .env.example .env      # Fill in required keys
-npm install
-npm run dev               # or npm start
-```
-
-Key env vars:
-
-```env
-MONGODB_URI=your-mongodb-uri
-JWT_SECRET=your-jwt-secret
-GEMINI_API_KEY=your-gemini-key
-GOOGLE_CREDENTIALS_BASE64=base64-of-google-credentials-json
-CORS_ORIGIN=http://localhost:5173
-PORT=5001
-```
-
-### 3. Frontend Setup
-
-```bash
-cd ../client
-cp .env.example .env      # Set VITE_API_URL
-npm install
-npm run dev
-```
-
-`.env`:
-
-```env
-VITE_API_URL=http://localhost:5001
-```
-
-Visit: `http://localhost:5173`
 
 ---
 
-## 🌐 Production Deployment
-
-**Frontend (Vercel)**
-- Root directory: `client`
-- Framework preset: Vite
-- Env var: `VITE_API_URL = https://your-backend.onrender.com`
-
-**Backend (Render)**
-- Service type: Web Service
-- Root directory: `server`
-- Build: `npm install`
-- Start: `npm start`
-- Env vars: `MONGODB_URI`, `JWT_SECRET`, `GEMINI_API_KEY`, `GOOGLE_CREDENTIALS_BASE64`, `CORS_ORIGIN`, `NODE_ENV=production`, `PORT=5001`
-
----
-
-## ✅ Testing & Quality
+## Testing & Quality
 
 - Manual end‑to‑end testing of:
   - Auth flows (signup/login, expired tokens).
@@ -246,9 +161,9 @@ Visit: `http://localhost:5173`
 
 ---
 
-## 📈 Why This Project Matters
+##  Why This Project Matters
 
-SpeakWise demonstrates:
+Eloquence demonstrates:
 - Real‑world full‑stack skills (React + Node + MongoDB).
 - Integration with external AI and speech services.
 - Non‑trivial product logic (streaks, skills, achievements, recommendations).
@@ -258,14 +173,3 @@ It’s designed to feel like an actual SaaS product: users can log in, record re
 
 ---
 
-## 🤝 Contributing
-
-For now this is an individual project, but contributions, ideas, and feedback are welcome.  
-Feel free to open issues or pull requests, or contact me via GitHub if you’d like to discuss improvements (e.g., automated tests, more AI prompts, better analytics).
-
----
-
-## 📜 License
-
-This project is currently shared for portfolio and educational purposes.  
-Please contact the author before using it commercially.
